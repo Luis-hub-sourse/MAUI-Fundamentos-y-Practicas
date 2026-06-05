@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HelloMAUI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+c10edfa735a4c10560a8bf86615fc26f58f08fc0")]
 [assembly: System.Reflection.AssemblyProductAttribute("HelloMAUI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HelloMAUI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

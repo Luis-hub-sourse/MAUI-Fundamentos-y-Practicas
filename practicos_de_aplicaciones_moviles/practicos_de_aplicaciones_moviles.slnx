@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="PerfilPersonalApp/PerfilPersonalApp.csproj" Id="d6e9b92f-b242-4a64-b834-c3d3423b2b36" />
   <Project Path="TP2_Ejercicios_CSharp/TP2_Ejercicios_CSharp.csproj" />
+  <Project Path="TP3_Extencion/TP3_Extencion.csproj" Id="9ec9adee-d5a4-464d-90db-8bbf64b1e9ea" />
+  <Project Path="TP3_POO_Colecciones/TP3_POO_Colecciones.csproj" Id="31f94f39-41ad-4a6a-867c-1fcdfacb9305" />
 </Solution>
