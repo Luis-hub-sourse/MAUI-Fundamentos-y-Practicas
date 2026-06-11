@@ -1,9 +1,14 @@
 <Solution>
-  <Project Path="BibliotecaApp/BibliotecaApp.csproj" Id="aef08ed2-d07f-42a8-ba9f-b6864f3647bc" />
+  <Project Path="BibliotecaApp/BibliotecaApp.csproj" Id="aef08ed2-d07f-42a8-ba9f-b6864f3647bc">
+    <Deploy Solution="Debug|*" />
+  </Project>
   <Project Path="CatalogoProductos/CatalogoProductos.csproj" Id="518061f5-2836-457d-9e73-ec53d2fcab94">
     <Deploy Solution="Debug|*" />
   </Project>
   <Project Path="PerfilPersonalApp/PerfilPersonalApp.csproj" Id="d6e9b92f-b242-4a64-b834-c3d3423b2b36">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="TiendaApp/TiendaApp.csproj" Id="7324fbe0-08dd-45b1-a5ec-a3d705723a0c">
     <Deploy Solution="Debug|*" />
   </Project>
   <Project Path="TP2_Ejercicios_CSharp/TP2_Ejercicios_CSharp.csproj" />
