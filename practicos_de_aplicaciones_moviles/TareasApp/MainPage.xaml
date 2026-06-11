@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+            xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+            x:Class="TareasApp.MainPage"
+            Title="Mis Tareas">
+
+    <StackLayout Padding="20" Spacing="10">
+        
+        <!-- Campo para agregar tarea -->
+        <Grid ColumnDefinitions="*, Auto" ColumnSpacing="10">
+            <Entry x:Name="txtNuevaTarea"
+                    Placeholder="Nueva tarea..."
+                    Grid.Column="0" />
+            <Button Text="Agregar"
+                    Clicked="OnAgregarClicked"
+                    BackgroundColor="#512BD4"
+                    TextColor="White"
+                    Grid.Column="1" />
+
+        </Grid>
+        <!-- Lista de tareas -->
+        <CollectionView x:Name="listaTareas"
+                        SelectionMode="None">
+            
+            <CollectionView.ItemTemplate>
+                
+                <DataTemplate>
+                    
+                    <Grid Padding="10" ColumnDefinitions="Auto, *, Auto">
+
+                        <!-- CheckBox para completar -->
+                        <CheckBox IsChecked="{Binding Completada}"
+                                    CheckedChanged="OnTareaCompletadaChanged"
+                                    Grid.Column="0" />
+                        
+                        <!-- Título de la tarea -->
+                        <Label Text="{Binding Titulo}"
+                                VerticalOptions="Center"
+                                Grid.Column="1" />
+                        
+                        <!-- Botón eliminar -->
+                        <Button Text=" "
+                                Clicked="OnEliminarClicked"
+                                BackgroundColor="Transparent"
+                                Grid.Column="2" />
+
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+        
+    </StackLayout>
+    
+</ContentPage>
