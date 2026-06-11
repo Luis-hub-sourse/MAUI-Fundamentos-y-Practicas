@@ -1,5 +1,8 @@
 <Solution>
-  <Project Path="CatalogoProductos/CatalogoProductos.csproj" Id="518061f5-2836-457d-9e73-ec53d2fcab94" />
+  <Project Path="BibliotecaApp/BibliotecaApp.csproj" Id="aef08ed2-d07f-42a8-ba9f-b6864f3647bc" />
+  <Project Path="CatalogoProductos/CatalogoProductos.csproj" Id="518061f5-2836-457d-9e73-ec53d2fcab94">
+    <Deploy Solution="Debug|*" />
+  </Project>
   <Project Path="PerfilPersonalApp/PerfilPersonalApp.csproj" Id="d6e9b92f-b242-4a64-b834-c3d3423b2b36">
     <Deploy Solution="Debug|*" />
   </Project>
