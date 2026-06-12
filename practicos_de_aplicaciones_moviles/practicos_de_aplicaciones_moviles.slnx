@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="API_REST/API_REST.csproj" Id="09e0eebd-1620-4862-892a-7c131f1e06e0" />
   <Project Path="BibliotecaApp/BibliotecaApp.csproj" Id="aef08ed2-d07f-42a8-ba9f-b6864f3647bc">
     <Deploy Solution="Debug|*" />
   </Project>
@@ -8,7 +9,9 @@
   <Project Path="PerfilPersonalApp/PerfilPersonalApp.csproj" Id="d6e9b92f-b242-4a64-b834-c3d3423b2b36">
     <Deploy Solution="Debug|*" />
   </Project>
-  <Project Path="TareasApp/TareasApp.csproj" Id="0b44c028-7828-43da-8fc8-3b9ec26d26ca" />
+  <Project Path="TareasApp/TareasApp.csproj" Id="0b44c028-7828-43da-8fc8-3b9ec26d26ca">
+    <Deploy Solution="Debug|*" />
+  </Project>
   <Project Path="TiendaApp/TiendaApp.csproj" Id="7324fbe0-08dd-45b1-a5ec-a3d705723a0c">
     <Deploy Solution="Debug|*" />
   </Project>

@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="API_REST.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Menú Principal">
+
+    <VerticalStackLayout
+        Padding="20"
+        Spacing="15">
+
+        <Label
+            FontSize="24"
+            HorizontalOptions="Center"
+            Text="Menú Principal" />
+
+        <Button
+            Clicked="BtnPost_Clicked"
+            Text="Posts" />
+
+        <Button
+            Clicked="BtnUsuarios_Clicked"
+            Text="Usuarios" />
+
+        <Button
+            Clicked="BtnPostID_Clicked"
+            Text="Post por ID" />
+
+    </VerticalStackLayout>
+
+</ContentPage>

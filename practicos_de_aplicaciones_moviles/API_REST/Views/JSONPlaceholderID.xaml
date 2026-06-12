@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="API_REST.Views.JSONPlaceholderID"
+             Title="JSONPlaceholderID">
+    
+    <VerticalStackLayout Spacing="10" Padding="10">
+
+        <CollectionView x:Name="listaPosts">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <StackLayout Padding="10">
+                        <Label Text="{Binding Title}"
+                               FontAttributes="Bold" />
+                        <Label Text="{Binding Body}"
+                               FontSize="12"
+                               TextColor="Gray" />
+                    </StackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Grid ColumnDefinitions="*,Auto">
+            <Entry x:Name="txtId"
+                   Placeholder="ID del post (1-100)"
+                   Keyboard="Numeric" />
+
+            <Button Text="Buscar"
+                    Grid.Column="1"
+                    Clicked="OnBuscarClicked" />
+        </Grid>
+
+        <StackLayout x:Name="resultado"
+                     Padding="10"
+                     IsVisible="False">
+
+            <Label x:Name="lblTitulo"
+                   FontAttributes="Bold"
+                   FontSize="18" />
+
+            <Label x:Name="lblCuerpo"
+                   FontSize="14"
+                   TextColor="Gray" />
+
+        </StackLayout>
+
+    </VerticalStackLayout>
+    
+</ContentPage>
