@@ -1,6 +1,11 @@
 <Solution>
-  <Project Path="API_REST/API_REST.csproj" Id="09e0eebd-1620-4862-892a-7c131f1e06e0" />
+  <Project Path="API_REST/API_REST.csproj" Id="09e0eebd-1620-4862-892a-7c131f1e06e0">
+    <Deploy Solution="Debug|*" />
+  </Project>
   <Project Path="BibliotecaApp/BibliotecaApp.csproj" Id="aef08ed2-d07f-42a8-ba9f-b6864f3647bc">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="Caracteristicas_Nativas/Caracteristicas_Nativas.csproj" Id="f8cf7003-7e0d-46db-9c6e-799048329727">
     <Deploy Solution="Debug|*" />
   </Project>
   <Project Path="CatalogoProductos/CatalogoProductos.csproj" Id="518061f5-2836-457d-9e73-ec53d2fcab94">
